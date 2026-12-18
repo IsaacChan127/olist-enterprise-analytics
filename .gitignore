@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local data, credentials and generated reports
+/data/
+/output/
+*.sqlite
+*.sqlite-*
+.env
+*.log
+/local-results/

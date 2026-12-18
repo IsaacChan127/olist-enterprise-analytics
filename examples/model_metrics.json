@@ -1,0 +1,30 @@
+{
+  "sklearn": "1.8.0",
+  "target": "Delivered after the promised calendar date, among delivered orders only",
+  "features": [
+    "state",
+    "weekday",
+    "promise_weeks"
+  ],
+  "split": "80th percentile purchase day, inclusive for holdout",
+  "holdout_start": "2018-05-24",
+  "total_orders": 99441,
+  "train_count": 71189,
+  "withheld_at_cutoff": 5702,
+  "holdout_count": 19579,
+  "train_late_rate": 0.07459017544845412,
+  "holdout_late_rate": 0.034526788906481434,
+  "constant_train_rate": {
+    "roc_auc": 0.5,
+    "average_precision": 0.034526788906481434,
+    "brier_loss": 0.03493976469550023
+  },
+  "logistic_regression": {
+    "roc_auc": 0.6875499083298823,
+    "average_precision": 0.07562615911253007,
+    "brier_loss": 0.036340295313433656
+  },
+  "interpretation": "Higher ROC AUC and average precision, lower Brier loss are better.",
+  "limitations": "Assumes the estimate and state were recorded at checkout. Excludes missing or inconsistent dates, cancellations and unresolved deliveries. The last cohort may underrepresent late deliveries. This single historical split tests ranking and probability accuracy, not operational impact.",
+  "warehouse_modified_ns": 1797362326282948416
+}
